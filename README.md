@@ -4,18 +4,24 @@
 
 <h3>general info</h3>
 
-  C+H freely .ᐟ<br>
-  frequently offtab 𓈒𓏸 AFK
+  ***anyone is welcome to C+H .ᐟ***<br><br>
+  frequently offtab or afk<br>
+  W2I if I don't respond
 
-  ⚠ please **DO NOT** copy my skins<br>
-  ask for inspo .ᐟ
+  ⚠ please ***DO NOT*** copy my skins<br>
+  ╰┈➤ ask for inspo
 
 <p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
 <img width="100%" alt="GEORGE" src="https://github.com/user-attachments/assets/30a10b58-72af-465a-987c-8a10ce5edf76"/>
 <p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
 
-<h3>about me .ᐟ</h3>
+<details>
+  <summary><h3>about me</h3></summary>
+  
+  18+ y/o 𓈒𓏸 INFJ 𓈒𓏸 lesbian ⚢<br><br>
+  **fav album:** rubber soul<br>
+  **fav movie:** a hard day's night<br>
+</details>
 
-18+ 𓈒𓏸 INFJ 𓈒𓏸 ⚢<br>
 <p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
 <img width="100%" alt="GEORGE" src="https://i.pinimg.com/736x/0d/05/c5/0d05c57aa9aa3d926ba7cb7d2ae017b9.jpg"/>
