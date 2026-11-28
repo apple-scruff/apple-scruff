@@ -24,4 +24,4 @@
 </details>
 
 <p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
-<img width="100%" alt="GEORGE" src="https://i.pinimg.com/736x/0d/05/c5/0d05c57aa9aa3d926ba7cb7d2ae017b9.jpg"/>
+<img width="100%" alt="GEORGE" src="https://github.com/user-attachments/assets/b06e9c0b-9823-4e6e-81ef-cbcd107dc8b2"/>
