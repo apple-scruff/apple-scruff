@@ -1,17 +1,21 @@
-<img width="100%" alt="GEORGE-OBSESSED USERBOX!" src="https://github.com/user-attachments/assets/984c6cf5-d956-440e-b637-a66be11be670"/>
+<img width="100%" alt="GEORGE" src="https://github.com/user-attachments/assets/984c6cf5-d956-440e-b637-a66be11be670"/>
+<br>
+<p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
 
----
-### info
+<h3>general info</h3>
 
-18+ 𓈒𓏸 𝘐𝘕𝘍𝘑 𓈒𓏸 ⚢<br>
+  C+H freely .ᐟ<br>
+  frequently offtab 𓈒𓏸 AFK
 
-  𝘊+𝘏 𝘧𝘳𝘦𝘦𝘭𝘺 .ᐟ<br>
-  𝘧𝘳𝘦𝘲𝘶𝘦𝘯𝘵𝘭𝘺 𝘰𝘧𝘧𝘵𝘢𝘣 𓈒𓏸 𝘢𝘧𝘬
+  ⚠ please **DO NOT** copy my skins<br>
+  ask for inspo .ᐟ
 
-  ⚠ 𝘱𝘭𝘦𝘢𝘴𝘦 𝙙𝙤 𝙣𝙤𝙩 𝘤𝘰𝘱𝘺 𝘮𝘺 𝘴𝘬𝘪𝘯𝘴<br>
-  𝘢𝘴𝘬 𝘧𝘰𝘳 𝘪𝘯𝘴𝘱𝘰 .ᐟ
+<p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
+<img width="100%" alt="GEORGE" src="https://github.com/user-attachments/assets/30a10b58-72af-465a-987c-8a10ce5edf76"/>
+<p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
 
----
+<h3>about me .ᐟ</h3>
 
-
-<img width="100%" alt="GEORGE-OBSESSED USERBOX!" src="https://i.pinimg.com/1200x/84/40/67/84406728dee9bb97b468551d76983719.jpg"/>
+18+ 𓈒𓏸 INFJ 𓈒𓏸 ⚢<br>
+<p align="center">・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・</p>
+<img width="100%" alt="GEORGE" src="https://i.pinimg.com/736x/0d/05/c5/0d05c57aa9aa3d926ba7cb7d2ae017b9.jpg"/>
