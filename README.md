@@ -12,7 +12,7 @@
   ╰┈➤ ask for inspo
 
 ---
-<img width="100%" alt="GEORGE" src="https://i.pinimg.com/736x/9f/ca/98/9fca9867ee7f7eaa08546cc01c2f325b.jpg"/>
+<img width="100%" alt="GEORGE" src="https://github.com/user-attachments/assets/481fdbce-95ca-4031-951f-3ad2aadbe7b2"/>
 
 ---
 
@@ -22,14 +22,6 @@
  
   **fav albums:** rubber soul, abbey road, all things must pass<br>
   **fav movie:** a hard day's night<br>
-</details>
-
-<details>
-  <summary><h3>boundaries</h3></summary>
-  please avoid covering me .ᐟ<br>
-  please don't bring any drama around me<br>
-  I can be pretty shy and may no non-verbal in public chat, please be patient with me<br>
-  whispers are always welcome though .ᐟ<br>
 </details>
 
 ---
